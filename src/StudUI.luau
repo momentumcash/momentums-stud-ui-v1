@@ -1,6 +1,6 @@
 --!nonstrict
 --[[
-	StudUI - Momentum's Stud UI kit for Roblox (ModuleScript)
+	StudUI - Momentum's Stud UI v1 kit for Roblox (ModuleScript)
 	=========================================================
 	Rebuilds, from scratch and without templates, every component of the "Stud UI" simulator style:
 	chunky 3D stud buttons, glossy purchase buttons, stud-header windows, dark glass bodies, product cards,

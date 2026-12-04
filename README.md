@@ -1,4 +1,4 @@
-# Momentum's Stud UI (free)
+# Momentum's Stud UI v1 (free)
 
 Simulator-style Roblox UI you can build in one line of code: chunky 3D stud buttons, glass windows, spinning sunbursts, rarity tabs and bouncy menus. Comes with a Claude Code skill that builds any new screen in the same style.
 
@@ -23,8 +23,8 @@ Made by **@momentumcash**. Free to use in your games.
 Connect Roblox Studio to Claude Code first: in Studio, **Assistant** > **...** > **Manage MCP Servers** > **Quick connect** > **Claude Code**. Open your game in Studio, then paste this into Claude Code:
 
 ```
-Set up Momentum's Stud UI from https://github.com/momentumcash/momentums-stud-ui
-Download it and copy the whole folder into ~/.claude/skills/momentums-stud-ui,
+Set up Momentum's Stud UI v1 from https://github.com/momentumcash/momentums-stud-ui-v1
+Download it and copy the whole folder into ~/.claude/skills/momentums-stud-ui-v1,
 then put StudUI, StudMotion and CheckUIIcons in ReplicatedStorage in my open Roblox Studio game
 and build the HUD from examples/02_Hud.luau into StarterGui so I can see it.
 ```
@@ -43,7 +43,7 @@ require(RS.Hud)(require(RS.StudUI), require(RS.CheckUIIcons), game.StarterGui)
 
 The other examples work the same way (Shop, Rebirth, Daily Rewards, Index). `06_MenuController` is a LocalScript that adds the animations and sounds.
 
-Want the skill too? Copy this folder into `~/.claude/skills/momentums-stud-ui/` (Windows: `C:\Users\<you>\.claude\skills\`) and restart Claude Code.
+Want the skill too? Copy this folder into `~/.claude/skills/momentums-stud-ui-v1/` (Windows: `C:\Users\<you>\.claude\skills\`) and restart Claude Code.
 
 ## Licence
 

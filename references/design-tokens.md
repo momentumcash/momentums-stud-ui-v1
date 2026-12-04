@@ -1,4 +1,4 @@
-# Design tokens — Momentum's Stud UI
+# Design tokens — Momentum's Stud UI v1
 
 Every value here was measured on the reference game (17 ScreenGuis, ~7,700 UI instances).
 `src/StudUI.luau` already encodes all of them (`UI.Fonts`, `UI.Colors`, `UI.ButtonThemes`, `UI.Rarities`,

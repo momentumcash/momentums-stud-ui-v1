@@ -1,6 +1,6 @@
 --!nonstrict
 --[[
-	StudMotion - motion, sound and responsive behaviour of the Momentum's Stud UI (client ModuleScript)
+	StudMotion - motion, sound and responsive behaviour of the Momentum's Stud UI v1 (client ModuleScript)
 	===================================================================================================
 	Every timing below is the exact value used by the reference game. Do not "improve" them: the snappy
 	0.05s press + Back-Out release IS the feel of the style.
