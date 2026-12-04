@@ -47,4 +47,4 @@ Want the skill too? Copy this folder into `~/.claude/skills/momentums-stud-ui-v1
 
 ## Licence
 
-MIT. Free to use in your games. Credits: `CREDITS.md`.
+MIT. Free to use in your games.
